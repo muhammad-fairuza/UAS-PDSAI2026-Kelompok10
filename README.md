@@ -82,29 +82,6 @@ streamlit run app.py
 ```
 Di Windows cukup klik dua kali `Jalankan_Demo_Streamlit.bat`. Aplikasi melatih Metode A dan B pada 299 pasien saat dibuka (beberapa detik), lalu menampilkan probabilitas risiko dari serum creatinine, ejection fraction, dan jenis kelamin. Demo ini hanya untuk keperluan akademik, bukan alat diagnosis.
 
-## Struktur Berkas
-
-```
-UAS-PDSAI2026-Kelompok10/
-├── 1. CODE_PROGRAM_SMOTEENN_HEART_FAILURE.ipynb   # eksperimen lengkap + output
-├── app.py                                        # demo Streamlit
-├── model_engine.py                               # SMOTE, ENN, Random Forest, preprocessing
-├── Jalankan_Demo_Streamlit.bat                   # peluncur demo (Windows)
-├── requirements.txt
-├── data/
-│   └── heart_failure_clinical_records_dataset.csv
-├── output/
-│   ├── Output_Program_UAS_SMOTEENN.pdf           # notebook + seluruh output
-│   ├── tabel_hasil/                              # semua tabel hasil (CSV)
-│   └── gambar/                                   # grafik hasil (PNG)
-├── paper/
-│   ├── Paper_SMOTEENN_HeartFailure_IEEE.pdf
-│   ├── Paper_SMOTEENN_HeartFailure_IEEE.docx
-│   └── latex/                                    # sumber IEEEtran (siap Overleaf)
-└── presentasi/
-    └── UAS_Presentasi_SMOTEENN_HeartFailure.pptx
-```
-
 ## Referensi
 
 1. P. A. Moreno-Sánchez, "Improvement of a prediction model for heart failure survival through explainable artificial intelligence," *Front. Cardiovasc. Med.*, vol. 10, 1219586, 2023. doi:10.3389/fcvm.2023.1219586
