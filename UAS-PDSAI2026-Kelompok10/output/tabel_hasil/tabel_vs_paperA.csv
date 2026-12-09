@@ -1,4 +1,0 @@
-,CV Balanced Acc,CV Sensitivity,CV F1,Test Accuracy,Test Balanced Acc,Test Sensitivity,Test Precision,Test F1
-Paper A (dilaporkan),0.74,0.64,0.65,0.75,0.71,0.58,0.62,0.6
-Metode A (reproduksi kami),0.659,0.522,0.533,0.733,0.686,0.552,0.593,0.571
-Metode B (adaptasi kami),0.73,0.671,0.63,0.667,0.673,0.69,0.488,0.571
